@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-02",
+  "guid": "e11b0026-9f05-5a46-8bdd-fc6f6993c0a1",
+  "externalId": "ai-news-2026-12-02",
+  "title": "Daily AI Newsletter — December 2, 2026",
+  "summary": "OpenAI proposed industry-wide limits on how capable AI models can get, Amazon put Anthropic's Claude on its own servers for the first time, and DeepMind shipped a model built to speed up cancer research.",
+  "publishDate": "2026-12-02T09:05:07-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 10334791,
+    "durationSeconds": 618.398186,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-02T15:15:25.859Z",
+  "updatedAt": "2026-12-02T15:15:25.859Z"
+}
