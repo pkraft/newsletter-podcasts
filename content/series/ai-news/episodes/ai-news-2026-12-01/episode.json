@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-01",
+  "guid": "9b31ae6f-e31b-5040-ae4e-83ef1a4a5565",
+  "externalId": "ai-news-2026-12-01",
+  "title": "Daily AI Newsletter — December 1, 2026",
+  "summary": "Anthropic delayed its next model to double down on safety, Nvidia's CEO denied wrongdoing in congressional testimony over China chip sales, and OpenAI scaled back a funding round after investors balked.",
+  "publishDate": "2026-12-01T19:24:08-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 11556068,
+    "durationSeconds": 694.750385,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-02T01:33:47.698Z",
+  "updatedAt": "2026-12-02T01:33:47.698Z"
+}
