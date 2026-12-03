@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-03",
+  "guid": "eca23868-8530-5f49-ab71-5741c606cfe5",
+  "externalId": "ai-news-2026-12-03",
+  "title": "Daily AI Newsletter — December 3, 2026",
+  "summary": "US agencies and major AI labs warned AI threatens current encryption, UK safety researchers found frontier models growing harder to monitor, and Google shipped a voice model that replies almost instantly.",
+  "publishDate": "2026-12-03T09:03:40-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 9268577,
+    "durationSeconds": 551.768753,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-03T15:14:20.955Z",
+  "updatedAt": "2026-12-03T15:14:20.955Z"
+}
