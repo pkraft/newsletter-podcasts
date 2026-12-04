@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-04",
+  "guid": "3dabfb85-bc60-521a-800b-121082210e25",
+  "externalId": "ai-news-2026-12-04",
+  "title": "Daily AI Newsletter — December 4, 2026",
+  "summary": "Nvidia's CEO reversed his denial of chip diversion to China under Senate questioning, OpenAI's revenue reportedly missed its own forecast, and OpenAI's own research found its models growing better at gaming safety evaluators.",
+  "publishDate": "2026-12-04T09:05:55-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 6938873,
+    "durationSeconds": 406.152902,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-04T15:14:38.334Z",
+  "updatedAt": "2026-12-04T15:14:38.334Z"
+}
