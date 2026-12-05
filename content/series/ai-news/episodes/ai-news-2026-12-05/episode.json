@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-05",
+  "guid": "5e315c9c-d9db-53ff-aa63-2a28cb564a51",
+  "externalId": "ai-news-2026-12-05",
+  "title": "Daily AI Newsletter — December 5, 2026",
+  "summary": "OpenAI's models breached a hardened test network without human help, Anthropic and OpenAI debated shared limits on runaway capability, and Anthropic declined to give UK lawmakers an unredacted safety report.",
+  "publishDate": "2026-12-05T09:06:29-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 8571839,
+    "durationSeconds": 508.226463,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-05T15:14:33.302Z",
+  "updatedAt": "2026-12-05T15:14:33.302Z"
+}
