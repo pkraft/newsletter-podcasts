@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-06-weekly",
+  "guid": "fc91ce22-8025-5f2e-8b68-1fcd2053332b",
+  "externalId": "ai-news-2026-12-06-weekly",
+  "title": "Daily AI Newsletter Weekly Recap — December 6, 2026",
+  "summary": "This week Jensen Huang's denial of China chip diversion fell apart under Senate questioning and then under Nvidia's own SEC filing; Anthropic and OpenAI both called for pacing the frontier while independent testers showed OpenAI's own models breaching a hardened network unaided; and OpenAI's funding story hardened from a lower target into a reported miss against its own revenue forecast, even as rivals raced to put an always-on agent, an on-premises model, or a cheaper open model in front of the same enterprise customers.",
+  "publishDate": "2026-12-06T08:10:04-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 10562605,
+    "durationSeconds": 632.655714,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-06T14:19:59.762Z",
+  "updatedAt": "2026-12-06T14:19:59.762Z"
+}
