@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-07",
+  "guid": "1a698b6c-0af9-5bec-9a34-977e748aae83",
+  "externalId": "ai-news-2026-12-07",
+  "title": "Daily AI Newsletter — December 7, 2026",
+  "summary": "OpenAI and Anthropic disclosed cryptography flaws their models found, a math institute credited a newly verified proof as historic without yet awarding its prize, and a research agent trained on a simulated web beat rivals trained on the real one.",
+  "publishDate": "2026-12-07T09:06:14-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 13162703,
+    "durationSeconds": 795.158753,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-07T15:15:23.787Z",
+  "updatedAt": "2026-12-07T15:15:23.787Z"
+}
