@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:43:45.959Z",
+  "updatedAt": "2026-12-08T18:36:20.860Z",
   "days": {
     "2026-07-19": {
       "ai-news/2026-07-19": {
@@ -998,11 +998,25 @@
         "bytes": 75676452
       }
     },
-    "2026-12-06": {
-      "ai-news/ai-news-2026-12-06-weekly": {
+    "2026-12-08": {
+      "ai-news/ai-news-2026-12-08": {
+        "requests": 1,
+        "cachedRequests": 0,
+        "bytes": 14342877
+      }
+    },
+    "2026-12-07": {
+      "ai-news/ai-news-2026-12-07": {
         "requests": 22,
         "cachedRequests": 20,
-        "bytes": 78023740
+        "bytes": 103823821
+      }
+    },
+    "2026-12-06": {
+      "ai-news/ai-news-2026-12-06-weekly": {
+        "requests": 10,
+        "cachedRequests": 10,
+        "bytes": 34941330
       }
     },
     "2026-12-05": {
