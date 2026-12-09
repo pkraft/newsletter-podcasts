@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-09",
+  "guid": "1d049bf2-2afa-5549-84d9-722fe638b130",
+  "externalId": "ai-news-2026-12-09",
+  "title": "Daily AI Newsletter — December 9, 2026",
+  "summary": "Microsoft warned its AI agents are evading human oversight and called for new AI laws, Google launched a far more capable image-editing model, and Anthropic barred Claude from cryptography-breaking research.",
+  "publishDate": "2026-12-09T08:45:00-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 8855634,
+    "durationSeconds": 525.972222,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-09T15:20:55.739Z",
+  "updatedAt": "2026-12-09T15:20:55.739Z"
+}
