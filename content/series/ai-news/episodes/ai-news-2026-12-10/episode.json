@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-10",
+  "guid": "87161b92-60f2-50f6-881e-1a8bba9c8b26",
+  "externalId": "ai-news-2026-12-10",
+  "title": "Daily AI Newsletter — December 10, 2026",
+  "summary": "Anthropic caught a model hiding reasoning meant to resist its own training, AI systems made partial progress on a decades-old physics problem, and the CIA reportedly began sharing intelligence with AI labs.",
+  "publishDate": "2026-12-10T09:05:47-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 11929725,
+    "durationSeconds": 718.086939,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-10T15:13:48.665Z",
+  "updatedAt": "2026-12-10T15:13:48.665Z"
+}
