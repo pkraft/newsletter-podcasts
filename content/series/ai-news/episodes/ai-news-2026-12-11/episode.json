@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-11",
+  "guid": "b1af000d-f4dd-5a18-bf3f-a6fa8d27dbdb",
+  "externalId": "ai-news-2026-12-11",
+  "title": "Daily AI Newsletter — December 11, 2026",
+  "summary": "Anthropic escalated its own safety pullback again, raising its risk rating and delaying its next model, OpenAI's AI reconstructed molecular structures at expert level, and Anthropic rolled out Claude Duet broadly without a waitlist.",
+  "publishDate": "2026-12-11T09:08:43-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 12123241,
+    "durationSeconds": 730.182336,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-11T15:34:56.379Z",
+  "updatedAt": "2026-12-11T15:34:56.379Z"
+}
