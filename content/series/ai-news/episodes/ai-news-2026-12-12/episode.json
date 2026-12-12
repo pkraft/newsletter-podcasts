@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-12",
+  "guid": "4e410d07-7026-5ce4-ae46-b0295246268c",
+  "externalId": "ai-news-2026-12-12",
+  "title": "Daily AI Newsletter — December 12, 2026",
+  "summary": "AI-driven cyberattacks forced Maryland into a state of emergency, OpenAI launched its newest flagship model, and Meta found its best AI agents still fail at most long-horizon tasks.",
+  "publishDate": "2026-12-12T09:09:10-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 11778424,
+    "durationSeconds": 708.636395,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-12T15:18:31.312Z",
+  "updatedAt": "2026-12-12T15:18:31.312Z"
+}
