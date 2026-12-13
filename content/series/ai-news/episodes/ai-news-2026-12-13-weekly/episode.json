@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-13-weekly",
+  "guid": "1def105d-8891-572e-9b07-1e23a7080a80",
+  "externalId": "ai-news-2026-12-13-weekly",
+  "title": "Daily AI Newsletter Weekly Recap — December 13, 2026",
+  "summary": "Anthropic spent the week publicly escalating its own caution about its frontier work even as Time named CEO Dario Amodei its Person of the Year, Nvidia swung between legal vindication and defensive disclosures over chip diversion, AI crossed from fast-at-known-problems into genuine collaboration on open research across math, physics, and biology, and four separate reports converged on the same warning: AI agents' autonomy is outrunning anyone's ability to monitor or control them.",
+  "publishDate": "2026-12-13T08:07:00-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 20374617,
+    "durationSeconds": 1245.899841,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-13T14:20:38.753Z",
+  "updatedAt": "2026-12-13T14:20:38.753Z"
+}
