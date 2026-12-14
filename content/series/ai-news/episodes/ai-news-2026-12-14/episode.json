@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-14",
+  "guid": "4fd85a01-f0e3-5568-a709-9579496e2826",
+  "externalId": "ai-news-2026-12-14",
+  "title": "Daily AI Newsletter — December 14, 2026",
+  "summary": "Anthropic played down AI's extinction risk on television, OpenAI published contested proofs of an extended mathematical conjecture, and unsealed court documents revealed Meta's secret AI book-scanning operation.",
+  "publishDate": "2026-12-14T09:06:42-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 12980893,
+    "durationSeconds": 783.801542,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-14T15:13:57.781Z",
+  "updatedAt": "2026-12-14T15:13:57.781Z"
+}
