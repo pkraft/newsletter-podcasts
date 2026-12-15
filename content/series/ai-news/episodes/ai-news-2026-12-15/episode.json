@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-15",
+  "guid": "65d663e3-a6ad-5d05-999b-c7cf607e9e40",
+  "externalId": "ai-news-2026-12-15",
+  "title": "Daily AI Newsletter — December 15, 2026",
+  "summary": "OpenAI launched a voice-controlled agent that takes over your computer, Google DeepMind mapped how cells relay internal signals, and DeepSeek shipped a sharply cheaper open-weight model with its own desktop-control skills.",
+  "publishDate": "2026-12-15T09:05:00-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 10226542,
+    "durationSeconds": 611.637506,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-15T15:14:03.688Z",
+  "updatedAt": "2026-12-15T15:14:03.688Z"
+}
