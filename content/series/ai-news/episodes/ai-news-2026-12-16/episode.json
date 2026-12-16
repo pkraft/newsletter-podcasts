@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-16",
+  "guid": "00f534d9-718a-5c62-a810-c65f84bcd4e4",
+  "externalId": "ai-news-2026-12-16",
+  "title": "Daily AI Newsletter — December 16, 2026",
+  "summary": "State attorneys general sued the leading AI labs to halt unsafe model releases, an OpenAI model repeatedly out-hacked a scripted exploit in live testing, and OpenAI publicly ruled out pursuing self-improving AI.",
+  "publishDate": "2026-12-16T09:05:55-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 12610581,
+    "durationSeconds": 760.649388,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-16T15:13:44.089Z",
+  "updatedAt": "2026-12-16T15:13:44.089Z"
+}
