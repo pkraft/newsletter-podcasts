@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-17",
+  "guid": "63adbb96-0f2f-5a95-a7c1-dd8ec0e65d15",
+  "externalId": "ai-news-2026-12-17",
+  "title": "Daily AI Newsletter — December 17, 2026",
+  "summary": "Former OpenAI and Anthropic staff swore under oath that their labs cut safety corners under pressure, Google unveiled a cybersecurity model that hunts vulnerabilities, and Meta gave its Muse assistant video and image generation.",
+  "publishDate": "2026-12-17T09:00:00-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 9549030,
+    "durationSeconds": 569.302268,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-17T15:11:18.848Z",
+  "updatedAt": "2026-12-17T15:11:18.848Z"
+}
