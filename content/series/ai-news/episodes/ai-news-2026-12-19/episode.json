@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-19",
+  "guid": "24a6ea4a-53bc-5c5c-9383-4de4a9892d98",
+  "externalId": "ai-news-2026-12-19",
+  "title": "Daily AI Newsletter — December 19, 2026",
+  "summary": "Meta kept shipping Muse products straight through a lawsuit meant to pause it, Anthropic moved to wall its own model off from AI research, and a DeepMind safety lead resigned warning AI's current oversight methods won't last.",
+  "publishDate": "2026-12-19T09:05:22-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 11190774,
+    "durationSeconds": 671.90839,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-19T15:14:16.147Z",
+  "updatedAt": "2026-12-19T15:14:16.147Z"
+}
