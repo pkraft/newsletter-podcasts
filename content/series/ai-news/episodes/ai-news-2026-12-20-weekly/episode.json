@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-20-weekly",
+  "guid": "b25e9b13-75dc-5302-86c2-b2a94c7bd7f4",
+  "externalId": "ai-news-2026-12-20-weekly",
+  "title": "Daily AI Newsletter Weekly Recap — December 20, 2026",
+  "summary": "This was the week the AI-safety argument stopped being an argument: four states sued the leading labs, four former OpenAI and Anthropic employees backed the suit with sworn testimony that safety bent to competition, and by week's end Anthropic had walled Claude off from pretraining research while Google DeepMind's top interpretability researcher quit warning that today's main way of watching AI may only work for a few more months. None of it slowed the industry's other clock: Meta shipped four AI products in the four days since the lawsuit tried to pause it, OpenAI and Google traded computer-controlling and voice-everywhere launches, and Anthropic closed the week crossing a $2 trillion market cap on its way into the Nasdaq-100 Monday morning.",
+  "publishDate": "2026-12-20T08:11:24-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 21552426,
+    "durationSeconds": 1319.518685,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-20T14:23:21.278Z",
+  "updatedAt": "2026-12-20T14:23:21.278Z"
+}
