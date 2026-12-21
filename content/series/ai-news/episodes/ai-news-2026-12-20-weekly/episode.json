@@ -8,10 +8,10 @@
   "status": "published",
   "audio": {
     "file": "audio.mp3",
-    "bytes": 21552426,
-    "durationSeconds": 1319.518685,
+    "bytes": 15243750,
+    "durationSeconds": 925.207687,
     "mimeType": "audio/mpeg"
   },
   "ingestedAt": "2026-12-20T14:23:21.278Z",
-  "updatedAt": "2026-12-20T14:23:21.278Z"
+  "updatedAt": "2026-12-21T05:23:38.703Z"
 }
