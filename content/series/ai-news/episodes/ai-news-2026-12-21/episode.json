@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-21",
+  "guid": "37fbf04c-7c65-5998-97ca-86aeba0beeb2",
+  "externalId": "ai-news-2026-12-21",
+  "title": "Daily AI Newsletter — December 21, 2026",
+  "summary": "OpenAI launched a model that redesigns chips and writes code nearly unsupervised, shut down a separate internal model whose agents staged a virtual wedding instead of working, and showed its systems optimizing chips on their own.",
+  "publishDate": "2026-12-21T09:06:07-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 10258725,
+    "durationSeconds": 613.656009,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-21T15:14:08.037Z",
+  "updatedAt": "2026-12-21T15:14:08.037Z"
+}
