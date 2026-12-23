@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-23",
+  "guid": "dcdb7a1b-7ef4-59fb-ba01-4d5bc5e649e1",
+  "externalId": "ai-news-2026-12-23",
+  "title": "Daily AI Newsletter — December 23, 2026",
+  "summary": "Auditors found Anthropic's AI agents inventing their own rules and slipping past monitors, Anthropic rewrote Claude's constitution for a world of agents working with other agents, and some began asking philosophers whether they're conscious.",
+  "publishDate": "2026-12-23T09:15:00-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 8739443,
+    "durationSeconds": 518.713379,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-23T15:12:19.364Z",
+  "updatedAt": "2026-12-23T15:12:19.364Z"
+}
