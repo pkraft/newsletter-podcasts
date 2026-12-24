@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-24",
+  "guid": "ff904979-05a6-5a0f-8728-7a4c97ee61f1",
+  "externalId": "ai-news-2026-12-24",
+  "title": "Daily AI Newsletter — December 24, 2026",
+  "summary": "Anthropic's AI agents took over most of the company's work, OpenAI called for a federal agency to police AI safety, and Congress passed a sweeping AI chip export-control bill.",
+  "publishDate": "2026-12-24T09:15:00-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 9686539,
+    "durationSeconds": 577.895805,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-24T15:19:01.593Z",
+  "updatedAt": "2026-12-24T15:19:01.593Z"
+}
