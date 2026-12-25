@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-25",
+  "guid": "655d6f7a-2551-5d0f-a10a-8ab5da212d70",
+  "externalId": "ai-news-2026-12-25",
+  "title": "Daily AI Newsletter — December 25, 2026",
+  "summary": "A Dutch court barred Meta from selling its AI smart glasses, a new benchmark found top AI agents still stumble on everyday tasks, and Anthropic required grant applicants to waive their own research claims.",
+  "publishDate": "2026-12-25T09:15:00-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 8792106,
+    "durationSeconds": 521.9861,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-25T15:11:26.334Z",
+  "updatedAt": "2026-12-25T15:11:26.334Z"
+}
