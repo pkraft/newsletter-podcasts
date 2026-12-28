@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-28",
+  "guid": "3ddb16ad-2b28-58b6-b305-aa7a7c5ebe0b",
+  "externalId": "ai-news-2026-12-28",
+  "title": "Daily AI Newsletter — December 28, 2026",
+  "summary": "Anthropic disabled a hidden device-check inside Claude Desktop after developers exposed it, Trump let a unanimous AI chip-export bill become law without signing it, and Google moved to block Gemini from weakening encryption.",
+  "publishDate": "2026-12-28T09:06:23-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 7852534,
+    "durationSeconds": 463.276463,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-28T15:14:28.325Z",
+  "updatedAt": "2026-12-28T15:14:28.325Z"
+}
