@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:50:47.719Z",
+  "updatedAt": "2026-12-29T15:07:51.933Z",
   "days": {
     "2026-07-19": {
       "ai-news/2026-07-19": {
@@ -1139,9 +1139,9 @@
     },
     "2026-12-28": {
       "ai-news/ai-news-2026-12-28": {
-        "requests": 1,
-        "cachedRequests": 0,
-        "bytes": 7853623
+        "requests": 12,
+        "cachedRequests": 10,
+        "bytes": 86509062
       }
     },
     "2026-12-27": {
