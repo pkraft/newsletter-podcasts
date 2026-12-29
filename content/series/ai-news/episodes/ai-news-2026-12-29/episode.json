@@ -1,0 +1,17 @@
+{
+  "id": "ai-news-2026-12-29",
+  "guid": "0ac2a116-99ad-5cbe-abc7-0693bc48200a",
+  "externalId": "ai-news-2026-12-29",
+  "title": "Daily AI Newsletter — December 29, 2026",
+  "summary": "Anthropic apologized for secretly collecting Claude Desktop users' device data, OpenAI reportedly told staff to prioritize revenue over growth ahead of its IPO, and Microsoft found coding agents work better without a boss.",
+  "publishDate": "2026-12-29T09:04:49-06:00",
+  "status": "published",
+  "audio": {
+    "file": "audio.mp3",
+    "bytes": 7828710,
+    "durationSeconds": 461.787596,
+    "mimeType": "audio/mpeg"
+  },
+  "ingestedAt": "2026-12-29T15:13:43.096Z",
+  "updatedAt": "2026-12-29T15:13:43.096Z"
+}
